@@ -1,0 +1,1 @@
+import requests; country = "Kenya"; url = f"https://restcountries.com{country}"; headers = {"User-Agent": "Mozilla/5.0"}; response = requests.get(url, headers=headers); data = response.json(); print("Status:", response.status_code); print(data[0]["name"]["official"] if isinstance(data, list) and len(data) > 0 else "No country found")
